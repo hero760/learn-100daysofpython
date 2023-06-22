@@ -7,7 +7,6 @@ student_scores = {
 }
 # 🚨 Don't change the code above 👆
 student_grades = {}
-# TODO-2: Write your code below to add the grades to student_grades.👇
 for key in student_scores:
     score = student_scores[key]
     if score > 90:
