@@ -1,0 +1,155 @@
+<mxfile host="Electron" modified="2023-06-22T14:55:59.200Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/21.5.0 Chrome/112.0.5615.204 Electron/24.5.1 Safari/537.36" etag="LtkNCy4WJEQk_vjN_CwZ" version="21.5.0" type="device">
+  <diagram name="Page-1" id="vtrzPaklUEkDRtS2963L">
+    <mxGraphModel dx="819" dy="478" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PUsit_UC0TmMhnwPslLj-1" value="&lt;div&gt;Play game&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="365" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-2" target="PUsit_UC0TmMhnwPslLj-32" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-2" value="&lt;div&gt;Player draws two cards&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="365" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-1" target="PUsit_UC0TmMhnwPslLj-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-4" target="PUsit_UC0TmMhnwPslLj-37" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-4" value="&lt;div&gt;Dealer &lt;br&gt;&lt;/div&gt;&lt;div&gt;Draws a card&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="361.95" y="570" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-5" target="PUsit_UC0TmMhnwPslLj-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-5" value="Dealer draws one card" style="whiteSpace=wrap;html=1;rounded=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="362.45" y="350" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-11" target="PUsit_UC0TmMhnwPslLj-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-24" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;labelBackgroundColor=none;" parent="PUsit_UC0TmMhnwPslLj-16" vertex="1" connectable="0">
+          <mxGeometry x="-0.1841" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-25" value="&lt;div&gt;No&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=15;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-11" target="PUsit_UC0TmMhnwPslLj-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-11" value="&lt;div&gt;Player - Draw &lt;br&gt;&lt;/div&gt;&lt;div&gt;a card?&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;rounded=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="364.95" y="430" width="115" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-15" target="PUsit_UC0TmMhnwPslLj-11" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="776.2" y="553.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-20" value="&lt;div style=&quot;font-size: 15px;&quot;&gt;No&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;labelBackgroundColor=none;" parent="PUsit_UC0TmMhnwPslLj-19" vertex="1" connectable="0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-15" target="PUsit_UC0TmMhnwPslLj-21" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="616.75" y="716.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-23" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;labelBackgroundColor=none;" parent="PUsit_UC0TmMhnwPslLj-22" vertex="1" connectable="0">
+          <mxGeometry x="-0.2089" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-15" value="&lt;div&gt;Score &lt;br&gt;&lt;/div&gt;&lt;div&gt;over 21?&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;rounded=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="556.95" y="497.5" width="119.5" height="112.5" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-21" value="&lt;div&gt;Bust - Dealer Wins&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="650" y="645" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-30" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=15;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-27" target="PUsit_UC0TmMhnwPslLj-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-27" value="&lt;div&gt;Dealer Hand &lt;br&gt;&lt;/div&gt;&lt;div&gt;greater than 16?&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;rounded=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="200" y="705" width="124.5" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-32" target="PUsit_UC0TmMhnwPslLj-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-32" value="&lt;div&gt;Player Score&lt;/div&gt;&lt;div&gt;Blackjack?&lt;br&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="366" y="210" width="118.05" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-35" value="Player Wins" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="564.05" y="230" width="145.95" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-32" target="PUsit_UC0TmMhnwPslLj-35" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-39" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=15;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-37" target="PUsit_UC0TmMhnwPslLj-27" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-37" value="&lt;div&gt;Dealer Has 2 Cards &lt;br&gt;&lt;/div&gt;&lt;div&gt;and Score&lt;/div&gt;&lt;div&gt;Blackjack?&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="380" y="690" width="160" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-40" value="Dealer Wins" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" parent="1" vertex="1">
+          <mxGeometry x="630" y="735" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PUsit_UC0TmMhnwPslLj-41" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=15;labelBackgroundColor=none;fontColor=default;" parent="1" source="PUsit_UC0TmMhnwPslLj-37" target="PUsit_UC0TmMhnwPslLj-40" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="PUsit_UC0TmMhnwPslLj-27" target="KlfRuJuMljXT3j25Mdp2-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="246.20000000000005" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-4" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;" vertex="1" connectable="0" parent="KlfRuJuMljXT3j25Mdp2-2">
+          <mxGeometry x="-0.2465" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-6" value="&lt;font size=&quot;1&quot;&gt;Yes&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="KlfRuJuMljXT3j25Mdp2-3" target="KlfRuJuMljXT3j25Mdp2-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-8" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="KlfRuJuMljXT3j25Mdp2-3" target="KlfRuJuMljXT3j25Mdp2-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270.5999999999999" y="1010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-3" value="Did dealer &lt;br&gt;go over 21?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="216.75" y="860" width="107.75" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-5" value="Bust - Player Wins" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650.005" y="875" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-12" value="No&lt;br&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="KlfRuJuMljXT3j25Mdp2-9" target="KlfRuJuMljXT3j25Mdp2-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-14" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="KlfRuJuMljXT3j25Mdp2-9" target="KlfRuJuMljXT3j25Mdp2-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-9" value="Is score &lt;br&gt;equal to &lt;br&gt;player?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="230.63" y="990" width="89.38" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-16" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="KlfRuJuMljXT3j25Mdp2-11" target="KlfRuJuMljXT3j25Mdp2-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="KlfRuJuMljXT3j25Mdp2-11" target="KlfRuJuMljXT3j25Mdp2-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-11" value="&lt;span style=&quot;color: rgb(240, 240, 240); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(42, 37, 47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Is score&lt;/span&gt;&lt;br style=&quot;border-color: rgb(0, 0, 0); color: rgb(240, 240, 240); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(42, 37, 47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;span style=&quot;color: rgb(240, 240, 240); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(42, 37, 47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;greater than&lt;/span&gt;&lt;br style=&quot;border-color: rgb(0, 0, 0); color: rgb(240, 240, 240); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(42, 37, 47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;span style=&quot;color: rgb(240, 240, 240); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(42, 37, 47); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;player?&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="232.98" y="1120" width="84.68" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-13" value="Draw" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650.01" y="1005" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-15" value="Dealer Wins" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="1130" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KlfRuJuMljXT3j25Mdp2-17" value="Player wins" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="215.32" y="1290" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
