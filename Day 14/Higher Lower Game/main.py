@@ -31,7 +31,7 @@ def higher_lower():
         next_round_value = value_b
         print(f"Against B: {value_b['name']}, a {value_b['description']}, from {value_b['country']}")
         print("")
-        user_guess = input() #TODO finish input
+        user_guess = str.lower(input("Which do you think has more followers?"))
 
 
 higher_lower()
