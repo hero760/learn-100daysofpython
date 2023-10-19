@@ -44,9 +44,14 @@ def higher_lower():
         user_guess = str.lower(input("Which do you think has more followers? "))
         if user_guess == correct_answer:
             score += 1
+            for blank in range(100):
+                print("\n")
         else:
             continue_playing = False
-            # TODO create a loop to clear the screen and display game over and the player's current score
+            for blank in range(100):
+                print("\n")
+            print(art.logo)
+            print(f"Sorry, that's wrong. Final score: {score}")
 
 
 higher_lower()
