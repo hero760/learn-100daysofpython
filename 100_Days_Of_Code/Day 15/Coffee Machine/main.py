@@ -30,3 +30,8 @@ resources = {
     "coffee": 100,
 }
 
+def coffe_machine():
+    get_coffee = True
+    while get_coffee:
+
+coffe_machine()
