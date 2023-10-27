@@ -40,8 +40,7 @@ def coffee_machine():
         elif user_input == "report":
             print(resources)
         elif user_input == "espresso":
-            # TODO process coins (pennies, nickles, dimes, and quarters) --- Cost $1.50 --- Give change back
-            # TODO make coffee
+            # print(f'Espresso will cost ${MENU["espresso"]["cost"]}')
             # Set new water value
             new_water_value = resources["water"] - MENU["espresso"]["ingredients"]["water"]
             resources["water"] = new_water_value
@@ -55,7 +54,17 @@ def coffee_machine():
                 print("Sorry there is not enough coffee.")
             else:
                 # Process the money
-                quarters = .25 * int(input("How many quarters"))
+                quarters = .25 * int(input("How many quarters?: "))
+                dimes = .10 * int(input("How many dimes?: "))
+                nickles = .05 * int(input("How many nickles?: "))
+                pennies = .01 * int(input("How many pennies?: "))
+                total_cash = quarters + dimes + nickles + pennies
+                if total_cash < MENU["espresso"]["cost"]:
+                    print("Sorry that's not enough money. Refunding money.")
+                else:
+                    refund = total_cash - MENU["espresso"]["cost"]
+                    print(f"Here is ${refund} in change.")
+                    print("Here is your espresso ☕. Enjoy!")
 
 
         # elif user_input == "latte":
