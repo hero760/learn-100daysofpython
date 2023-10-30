@@ -33,17 +33,6 @@ resources = {
 
 def coffee_choice(user_coffee_choice):
     user_input = user_coffee_choice
-    # Check the resource values
-    if resources["water"] < 0:
-        print("Sorry there is not enough water.")
-        return
-    elif resources["coffee"] < 0:
-        print("Sorry there is not enough coffee.")
-        return
-    elif resources["milk"] < MENU[user_input][]:
-        print("Sorry there is not enough milk.")
-        return
-
     print(f'{user_input} will cost ${MENU[f"{user_input}"]["cost"]}')
     # Set new water value
     if "water" in MENU[user_input]["ingredients"]:
@@ -57,19 +46,26 @@ def coffee_choice(user_coffee_choice):
     if "milk" in MENU[user_input]["ingredients"]:
         new_milk_value = resources["milk"] - MENU[user_input]["ingredients"]["milk"]
         resources["milk"] = new_milk_value
-
-    # Process the money
-    quarters = .25 * int(input("How many quarters?: "))
-    dimes = .10 * int(input("How many dimes?: "))
-    nickles = .05 * int(input("How many nickles?: "))
-    pennies = .01 * int(input("How many pennies?: "))
-    total_cash = quarters + dimes + nickles + pennies
-    if total_cash < MENU[user_input]["cost"]:
-        print("Sorry that's not enough money. Refunding money.")
+    # Check the resource values, if values are valid then it will process money and make the drink
+    if resources["water"] < 0:
+        print("Sorry there is not enough water.")
+    elif resources["coffee"] < 0:
+        print("Sorry there is not enough coffee.")
+    elif resources["milk"] < 0:
+        print("Sorry there is not enough milk.")
     else:
-        refund = round(total_cash - MENU[user_input]["cost"], 2)
-        print(f"Here is ${refund} in change.")
-        print(f"Here is your {user_input} ☕. Enjoy!")
+        # Process the money
+        quarters = .25 * int(input("How many quarters?: "))
+        dimes = .10 * int(input("How many dimes?: "))
+        nickles = .05 * int(input("How many nickles?: "))
+        pennies = .01 * int(input("How many pennies?: "))
+        total_cash = quarters + dimes + nickles + pennies
+        if total_cash < MENU[user_input]["cost"]:
+            print("Sorry that's not enough money. Refunding money.")
+        else:
+            refund = round(total_cash - MENU[user_input]["cost"], 2)
+            print(f"Here is ${refund} in change.")
+            print(f"Here is your {user_input} ☕. Enjoy!")
 
 
 def coffee_machine():
