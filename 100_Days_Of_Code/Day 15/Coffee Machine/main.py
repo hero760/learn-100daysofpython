@@ -33,6 +33,7 @@ resources = {
 
 def coffee_choice(user_coffee_choice):
     user_input = user_coffee_choice
+    out_of_resources = False
     print(f'{user_input} will cost ${MENU[f"{user_input}"]["cost"]}')
     # Set new water value
     if "water" in MENU[user_input]["ingredients"]:
@@ -47,13 +48,14 @@ def coffee_choice(user_coffee_choice):
         new_milk_value = resources["milk"] - MENU[user_input]["ingredients"]["milk"]
         resources["milk"] = new_milk_value
     # Check the resource values, if values are valid then it will process money and make the drink
-    if resources["water"] < 0:
+    if resources["water"] < MENU[user_input]["ingredients"]["water"]:
         print("Sorry there is not enough water.")
-    elif resources["coffee"] < 0:
+    if resources["coffee"] < MENU[user_input]["ingredients"]["coffee"]:
         print("Sorry there is not enough coffee.")
-    elif resources["milk"] < 0:
-        print("Sorry there is not enough milk.")
-    else:
+    if user_input == MENU[user_input]["ingredients"]["milk"]:
+        if resources["milk"] < MENU[user_input]["ingredients"]["milk"]:
+            print("Sorry there is not enough milk.")
+    if not out_of_resources:
         # Process the money
         quarters = .25 * int(input("How many quarters?: "))
         dimes = .10 * int(input("How many dimes?: "))
