@@ -1,10 +1,22 @@
-import turtle
+# import turtle
+#
+# timmy = turtle.Turtle()
+# print(timmy)
+# timmy.shape("turtle")
+# timmy.color("blue")
+# timmy.forward(100)
+#
+# my_screen = turtle.Screen()
+# print(my_screen.canvheight)
+# my_screen.exitonclick()
 
-timmy = turtle.Turtle()
-print(timmy)
-timmy.shape("turtle")
-timmy.color("blue")
+from prettytable import PrettyTable
 
-my_screen = turtle.Screen()
-print(my_screen.canvheight)
-my_screen.exitonclick()
+table = PrettyTable()
+table.field_names = ["Pokemon Name", "Type"]
+table.add_rows(
+    [
+    ["Pikachu", "Electric"],
+    ["Squirtle", "Water"],
+    ]
+)
