@@ -18,5 +18,8 @@ table.add_rows(
     [
     ["Pikachu", "Electric"],
     ["Squirtle", "Water"],
+    ["Charmander", "Fire"]
     ]
 )
+table.align = "l"
+print(table)
