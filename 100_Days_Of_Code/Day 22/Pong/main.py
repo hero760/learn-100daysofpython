@@ -13,7 +13,9 @@ screen.tracer(0)
 right_paddle = Paddle((350, 0))
 left_paddle = Paddle((-350, 0))
 ball = Ball()
+scoreboard = Scoreboard()
 
+# Listen for game inputs
 screen.listen()
 screen.onkey(right_paddle.move_up, "Up")
 screen.onkey(right_paddle.move_down, "Down")
@@ -25,5 +27,12 @@ while game_is_on:
     time.sleep(0.1)
     screen.update()
     ball.move()
+
+    # Detection on either side of the screen
+    if ball.ycor() > 280 or ball.ycor() < -280:
+        ball.bounce()
+
+    # Detection with paddles
+    # if ball.position
 
 screen.exitonclick()

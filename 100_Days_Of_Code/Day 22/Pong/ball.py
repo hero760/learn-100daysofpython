@@ -17,3 +17,13 @@ class Ball(Turtle):
 
     def move(self):
         self.forward(FORWARD)
+
+    def bounce(self):
+        if 0 < self.heading() < 90:
+            self.setheading(self.heading() - 90)
+        elif 90 < self.heading() < 180:
+            self.setheading(self.heading() + 90)
+        elif 180 < self.heading() < 270:
+            self.setheading(self.heading() - 90)
+        elif 270 < self.heading():
+            self.setheading(self.heading() + 90)
