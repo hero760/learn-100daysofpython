@@ -4,12 +4,14 @@ from ball import Ball
 from scoreboard import Scoreboard
 import time
 
+# Set the Game Screen
 screen = Screen()
 screen.bgcolor("black")
 screen.setup(width=800, height=600)
 screen.title("Pong")
 screen.tracer(0)
 
+# Set Game Objects
 right_paddle = Paddle((350, 0))
 left_paddle = Paddle((-350, 0))
 ball = Ball()
