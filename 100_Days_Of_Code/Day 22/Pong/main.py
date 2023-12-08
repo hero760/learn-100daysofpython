@@ -35,6 +35,7 @@ while game_is_on:
         ball.bounce()
 
     # Detection with paddles
-    # if ball.position
+    # TODO detection based on x cords and y cords
+    if ball.xcor() == right_paddle.xcor() and
 
 screen.exitonclick()
