@@ -23,3 +23,9 @@ class Paddle(Turtle):
     def move_down(self):
         self.setheading(DOWN)
         self.forward(FORWARD)
+        
+    def paddle_detection(self, ball):
+        # TODO detection based on x cords and y cords
+        # or ball.ycor()
+        if self.xcor() - 20 <= ball.xcor() <= self.xcor() + 20:
+            return True
