@@ -32,10 +32,10 @@ while game_is_on:
 
     # Detection on either side of the screen
     if ball.ycor() > 280 or ball.ycor() < -280:
-        ball.bounce()
+        ball.wall_bounce()
 
     # Detection with paddles
     if left_paddle.paddle_detection(ball) or right_paddle.paddle_detection(ball) is True:
-        ball.bounce()
+        ball.player_bounce()
         print("test")
 screen.exitonclick()
