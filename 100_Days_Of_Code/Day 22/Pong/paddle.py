@@ -28,5 +28,4 @@ class Paddle(Turtle):
         # TODO detection based on x cords and y cords
         # or ball.ycor()
         if self.xcor() - 20 <= ball.xcor() <= self.xcor() + 20 and self.ycor() - 20 <= ball.ycor() <= self.ycor() + 20:
-
             return True
