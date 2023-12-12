@@ -36,7 +36,7 @@ while game_is_on:
 
     # Detection with paddles
     if left_paddle.paddle_detection(ball) is True:
-        ball.player_bounce("left")
+        ball.player_bounce()
     if right_paddle.paddle_detection(ball) is True:
-        ball.player_bounce("right")
+        ball.player_bounce()
 screen.exitonclick()
