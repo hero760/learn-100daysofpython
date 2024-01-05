@@ -15,7 +15,8 @@ screen.tracer(0)
 right_paddle = Paddle((350, 0))
 left_paddle = Paddle((-350, 0))
 ball = Ball()
-scoreboard = Scoreboard()
+left_scoreboard = Scoreboard()
+right_scoreboard = Scoreboard()
 
 # Listen for game inputs
 screen.listen()
