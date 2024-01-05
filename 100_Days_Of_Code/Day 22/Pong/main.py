@@ -40,4 +40,14 @@ while game_is_on:
         ball.player_bounce()
     if right_paddle.paddle_detection(ball) is True:
         ball.player_bounce()
+
+    # Detection of missing the paddles
+    if ball.xcor() > 280:
+        # TODO left side get a point
+        pass
+    if ball.xcor() < -280:
+        # TODO right side get a point
+        pass
+
+
 screen.exitonclick()
