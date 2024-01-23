@@ -53,5 +53,8 @@ class Ball(Turtle):
     def next_round(self):
         if self.heading() <= 180:
             self.setheading(self.heading() + 180)
+            self.goto(0, 0)
         else:
             self.setheading(self.heading() - 180)
+            self.goto(0, 0)
+

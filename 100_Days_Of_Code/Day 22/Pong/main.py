@@ -15,8 +15,8 @@ screen.tracer(0)
 right_paddle = Paddle((350, 0))
 left_paddle = Paddle((-350, 0))
 ball = Ball()
-left_scoreboard = Scoreboard()
-right_scoreboard = Scoreboard()
+left_scoreboard = Scoreboard(-150)
+right_scoreboard = Scoreboard(150)
 
 # Listen for game inputs
 screen.listen()
@@ -42,12 +42,16 @@ while game_is_on:
         ball.player_bounce()
 
     # Detection of missing the paddles
-    if ball.xcor() > 280:
-        # TODO left side get a point
-        pass
-    if ball.xcor() < -280:
-        # TODO right side get a point
-        pass
+    # Right Paddle
+    if ball.xcor() > 380:
+        left_scoreboard.current_score += 1
+        left_scoreboard.update_scoreboard()
+        ball.next_round()
+    # Left Paddle
+    if ball.xcor() < -380:
+        right_scoreboard.current_score += 1
+        right_scoreboard.update_scoreboard()
+        ball.next_round()
 
 
 screen.exitonclick()

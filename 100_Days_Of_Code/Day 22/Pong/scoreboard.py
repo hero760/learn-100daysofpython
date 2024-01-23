@@ -4,13 +4,13 @@ FONT = ("consolas", 16, "normal")
 
 
 class Scoreboard(Turtle):
-    def __init__(self):
+    def __init__(self, setup_x_cord):
         super().__init__()
         self.hideturtle()
         self.penup()
         self.color("white")
         self.speed("fastest")
-        self.goto(0, 270)
+        self.goto(setup_x_cord, 270)
         self.current_score = 0
         self.update_scoreboard()
 
