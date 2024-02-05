@@ -1,3 +1,4 @@
+import random
 import time
 from turtle import Screen
 from player import Player
@@ -7,8 +8,9 @@ from scoreboard import Scoreboard
 # Set the game variables
 player = Player()
 scoreboard = Scoreboard()
-car_manager = CarManager()
+cars = []
 screen = Screen()
+level = 1
 
 # Set up the game Screen
 screen.setup(width=600, height=600)
@@ -21,10 +23,25 @@ screen.onkey(player.move_forward, "Up")
 game_is_on = True
 while game_is_on:
     time.sleep(0.1)
+    # Detect player and car collision
+    for car in cars:
+        if car.xcor() + 10 > player.xcor() > car.xcor() - 10 and car.ycor() + 20 > player.ycor() > car.ycor() - 20:
+            print("Game Over")
+
+    # Add new cars to the playing field
+    if random.choice([True, False]):
+        if random.choice([True, False]):
+            cars.append(CarManager(level))
+
+    # Move all the cars
+    for car in cars:
+        car.move()
 
     # Check if the player hit the finish line and start next round
     if player.finish_line():
         scoreboard.next_level()
-        car_manager.next_level()
-        car_manager.move()
+        level += 1
+        for car in cars:
+            car.next_level()
+
     screen.update()
