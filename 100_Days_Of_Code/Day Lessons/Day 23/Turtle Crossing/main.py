@@ -26,8 +26,9 @@ while game_is_on:
     # Detect player and car collision
     for car in cars:
         if car.xcor() + 10 > player.xcor() > car.xcor() - 10 and car.ycor() + 20 > player.ycor() > car.ycor() - 20:
-            print("Game Over")
-
+            game_over = Scoreboard()
+            game_over.game_over()
+            game_is_on = False
     # Add new cars to the playing field
     if random.choice([True, False]):
         if random.choice([True, False]):
@@ -45,3 +46,4 @@ while game_is_on:
             car.next_level()
 
     screen.update()
+screen.exitonclick()

@@ -16,3 +16,8 @@ class Scoreboard(Turtle):
         self.level += 1
         self.clear()
         self.write(f"Level: {self.level}", font=FONT)
+
+    def game_over(self):
+        self.clear()
+        self.goto(0,0)
+        self.write("Game Over!", font=FONT)
