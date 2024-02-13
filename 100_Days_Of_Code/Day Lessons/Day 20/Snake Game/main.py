@@ -3,13 +3,13 @@ from snake import Snake
 import time
 
 
-# Creates new turtles (Snake segments) and adds all_turtles which is the main control of the turtles
+# Creates new turtles (Snake Game segments) and adds all_turtles which is the main control of the turtles
 
 # Set up the screen for the game
 screen = Screen()
 screen.setup(width=600, height=600)
 screen.bgcolor("black")
-screen.title("My Snake Games")
+screen.title("My Snake Game Games")
 screen.tracer(0)
 
 snake = Snake()
