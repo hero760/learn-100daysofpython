@@ -29,5 +29,12 @@ data = pandas.read_csv("weather_data.csv")
 #     temp_list_total += number
 # # temp_list_average = temp_list_total / temp_list_length
 #
-# print(data["temp"].max())
-print(data[data.temp] == data.temp.max)
+# max_temp = data["temp"].max()
+# print(max_temp)
+# print(data[data["temp"] == max_temp])
+# print(data[data["day"] == "Monday"])
+
+# monday = data[data.day == "Monday"]
+# f_temp = (monday.temp * 9/5) + 32
+# print(f_temp)
+
